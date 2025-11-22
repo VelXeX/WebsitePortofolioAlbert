@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfolio - Home</title>
+<style>
+  /* Reset & dasar */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a0033, #440066, #220044);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  /* Navbar */
+  nav {
+    width: 100%;
+    background: #2c004e;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    box-shadow: 0 3px 10px #8a2be2;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  nav a {
+    color: #d2a8ff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: color 0.3s;
+  }
+  nav a:hover,
+  nav a:focus {
+    color: #ff66cc;
+    text-shadow: 0 0 12px #ff66cc;
+  }
+
+  /* Container utama */
+  .home-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+  }
+
+  /* Judul */
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    text-shadow: 0 0 25px #af84ff;
+  }
+
+  /* Foto */
+  .profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid #9b4dff;
+    box-shadow: 0 0 40px #af84ff;
+    object-fit: cover;
+    margin-bottom: 25px;
+    transition: box-shadow 0.3s;
+  }
+  .profile-photo:hover {
+    box-shadow: 0 0 60px #ff66cc, 0 0 90px #ff66cc;
+  }
+
+  /* Caption */
+  p.caption {
+    font-size: 1.2rem;
+    color: #b8b8ffcc;
+    text-shadow: 0 0 10px #555579;
+    margin-bottom: 35px;
+  }
+
+  /* Tombol aksi */
+  .action-button {
+    background: transparent;
+    border: 2px solid #ff66cc;
+    color: #ff66cc;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 0 20px #ff66cc;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  }
+  .action-button:hover,
+  .action-button:focus {
+    background-color: #ff66cc;
+    color: #220044;
+    box-shadow: 0 0 40px #ff99dd;
+  }
+
+  /* Responsive */
+  @media screen and (max-width: 480px) {
+    h1 {
+      font-size: 2rem;
+    }
+    .profile-photo {
+      width: 150px;
+      height: 150px;
+    }
+    .action-button {
+      padding: 10px 24px;
+      font-size: 1rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" aria-label="Home Page">Home</a>
+  <a href="about.html" aria-label="About Page">About</a>
+  <a href="skills.html" aria-label="Skills Page">Skills</a>
+  <a href="contact.html" aria-label="Contact Page">Contact</a>
+</nav>
+
+<div class="home-container" role="main">
+  <h1>Hi, i'm Albert Jonea Setiawan</h1>
+  <img src="https://i.ibb.co/0ntZQQQ/your-photo.jpg" alt="Albert Jonea Setiawan" class="profile-photo" />
+  <p class="caption">Let's Explore All Things About Me</p>
+  <a href="about.html" class="action-button" role="button">Explore About Me</a>
+</div>
+
+</body>
+</html>
